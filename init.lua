@@ -9,7 +9,7 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup({
   {
     "AstroNvim/AstroNvim",
-    version = "^4",
+    version = "^7",
     import = "astronvim.plugins",
     opts = {
       mapleader = " ",
