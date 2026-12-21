@@ -7,6 +7,7 @@
   "astrolsp": { "branch": "main", "commit": "3076ba9bbdde354bfcd085e55c0b41d4ac75b0a4" },
   "astrotheme": { "branch": "main", "commit": "f57fdd3eaeaac5572e60325f2b78ee75676a11fd" },
   "astroui": { "branch": "main", "commit": "f3a7dd6b01d8394a5c0a5f285ba22911ec227b8f" },
+  "backend-tmux": { "branch": "master", "commit": "9e9e6aa9b3eb7a8d3896a993611622ac97abff52" },
   "better-escape.nvim": { "branch": "master", "commit": "199dcc2643dec5d8dbdab4ec672cf405224dcb3b" },
   "blame-column.nvim": { "branch": "main", "commit": "af31fdd83905d1a07a115ac28ba93bbf93940bfc" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
